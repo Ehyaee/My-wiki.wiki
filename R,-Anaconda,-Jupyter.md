@@ -8,6 +8,6 @@
 * Type y
 * Exit after process done 
 * Open command prompt
-* Type jupyter notebook to open notebook in browser
+* Type jupyter notebook to open notebook in browser (Run shell terminal)
 
 
