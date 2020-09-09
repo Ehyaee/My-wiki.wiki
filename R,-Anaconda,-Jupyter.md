@@ -8,6 +8,6 @@
 * Type y
 * Exit after process done 
 * Open command prompt
-* Type jupyter notebook to open notebook in browser (Run shell terminal)
+* Type jupyter notebook to open notebook in browser (Run Anaconda Power shell Prompt (Anaconda) :))
 
 
